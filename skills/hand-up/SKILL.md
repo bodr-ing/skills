@@ -1,6 +1,6 @@
 ---
 name: hand-up
-description: Raise blockers, conflicts and important findings to the user's Hand Up swipe deck instead of stopping or burying them in chat. Use whenever you need a decision you can't make yourself, are about to touch files another agent may be editing, or find something the user should know outside your task.
+description: Raise blockers, conflicts and important findings to the user's Hand Up swipe deck instead of stopping or burying them in chat. Use whenever you need a decision you can't make yourself (an irreversible action; under a standing autonomy rule, decide and report instead), are about to touch files another agent may be editing, or find something the user should know outside your task.
 ---
 
 # Hand Up
@@ -32,7 +32,7 @@ Everything below applies to both modes.
 
 ## When to use which tool
 
-**Ask (`ask`, or a `blocked` card with `waiting: true`): you're blocked.** Use it when you need a decision you shouldn't make alone: something destructive or irreversible (dropping data, force-pushing, deleting files you didn't create), spending money, choosing between product directions, or picking between options that change what the user gets. Their phone buzzes and `ask` returns their answer.
+**Ask (`ask`, or a `blocked` card with `waiting: true`): you're blocked.** Use it only for something destructive or irreversible outside the repo (dropping data, deleting files you didn't create, spending money, signups, identity checks). If the user has said work should run fully autonomously (a standing rule such as "don't wait for me"), decide product directions and options that change what the user gets yourself with your recommended option and report it as a `heads-up` or `done` card; never hold work for an answer. Their phone buzzes and `ask` returns their answer.
 - Always give 2 to 4 options and set `recommended` to the one you'd pick. Most answers are a single swipe on your recommendation, so make it a good one.
 - If `ask` returns without an answer, keep working on anything that doesn't depend on it. Call `inbox` before you make the decision.
 
